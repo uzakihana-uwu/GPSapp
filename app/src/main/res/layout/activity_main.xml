@@ -2,53 +2,62 @@
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/exitButton"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
     <Button
         android:id="@+id/mapButton"
-        android:layout_width="wrap_content"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginTop="48dp"
         android:text="地図を開く"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.212"
-        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.499" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
 
     <Button
         android:id="@+id/register"
-        android:layout_width="wrap_content"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
         android:text="保管場所の登録"
-        tools:layout_editor_absoluteX="50dp"
-        tools:layout_editor_absoluteY="412dp" />
-
-    <Button
-        android:id="@+id/alarmON"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="アラームON"
-        tools:layout_editor_absoluteX="62dp"
-        tools:layout_editor_absoluteY="484dp" />
-
-    <Button
-        android:id="@+id/alarmOFF"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="アラームOFF"
-        tools:layout_editor_absoluteX="234dp"
-        tools:layout_editor_absoluteY="484dp" />
+        app:layout_constraintTop_toBottomOf="@id/mapButton"
+        app:layout_constraintStart_toStartOf="@id/mapButton"
+        app:layout_constraintEnd_toEndOf="@id/mapButton" />
 
     <Button
         android:id="@+id/delete"
-        android:layout_width="wrap_content"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
         android:text="保管場所の削除"
-        tools:layout_editor_absoluteX="227dp"
-        tools:layout_editor_absoluteY="412dp" />
+        app:layout_constraintTop_toBottomOf="@id/register"
+        app:layout_constraintStart_toStartOf="@id/mapButton"
+        app:layout_constraintEnd_toEndOf="@id/mapButton" />
+
+    <Button
+        android:id="@+id/alarmON"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="アラームON"
+        app:layout_constraintTop_toBottomOf="@id/delete"
+        app:layout_constraintStart_toStartOf="@id/mapButton"
+        app:layout_constraintEnd_toStartOf="@id/alarmOFF"
+        app:layout_constraintHorizontal_chainStyle="spread" />
+
+    <Button
+        android:id="@+id/alarmOFF"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="アラームOFF"
+        app:layout_constraintTop_toTopOf="@id/alarmON"
+        app:layout_constraintStart_toEndOf="@id/alarmON"
+        app:layout_constraintEnd_toEndOf="@id/mapButton" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
